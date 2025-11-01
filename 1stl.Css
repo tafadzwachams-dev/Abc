@@ -1,0 +1,65 @@
+Css
+html,body{ 
+  height: 100%;
+  background-color: orange;
+  font-family: Arial;
+  margin: 0;
+  padding: 0;
+}
+.container { 
+  display: flex;
+justify-content:space around ;
+align-items: center;
+background-color: white;
+padding: 20px;
+border-radius: 100px;
+height: 100px;}
+.box{ background-color: lightgreen;
+border: 10px gray;
+border-radius: 30px;
+padding: 10px;
+flex: 1;
+margin: 10px;
+text-align: center;
+font-weight: bold;
+  box-shadow: 10px 10px 10px black;
+  text-decoration: none;
+}
+.mypic{
+  border: 5px solid green;
+  border-radius: 200px;
+  box-shadow: 10px 10px 10px black;
+}
+navbar {
+  background-color: darkgreen;
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  width: 100;
+}
+.navbar ul {
+  list-style: none;          /* removes bullet points */
+  margin: 0;
+  padding: 0;
+  display: flex;             /* arranges items horizontally */
+  justify-content: center;   /* centers the menu items */
+}
+
+.navbar li {
+  margin: 0 20px;            /* space between items */
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;     /* removes underline */
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s;    /* smooth hover effect */
+}
+
+.navbar a:hover {
+  color: yellow;             /* color change on hover */
+}
+
+
+
